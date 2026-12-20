@@ -1,0 +1,10 @@
+{
+  "versionCode": 138,
+  "versionName": "2.38",
+  "apk": "https://github.com/tanwt970507/familybox-release/releases/download/v2.38/familybox-2.38-vc138.apk",
+  "size": 31919861,
+  "sha256": "5c97f5532312cf0c766c22a4f8a621baa02a08b8cc3b7ce9027bbe6c86e3c0f4",
+  "changelog": "1. 自动更新源切换到 GitHub，国内网络直连失败会自动换加速镜像\n2. 下载支持断点续传，装到一半断了可以接着下\n3. 进度百分比显示更准",
+  "force": false,
+  "minSupported": 0
+}
