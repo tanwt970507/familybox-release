@@ -1,10 +1,10 @@
 {
-  "versionCode": 140,
-  "versionName": "2.40",
-  "apk": "https://github.com/tanwt970507/familybox-release/releases/download/v2.40/familybox-2.40-vc140.apk",
+  "versionCode": 141,
+  "versionName": "2.41",
+  "apk": "https://github.com/tanwt970507/familybox-release/releases/download/v2.41/familybox-2.41-vc141.apk",
   "size": 31919861,
-  "sha256": "e3f8c439ccf65fd785ea256cf294de79014fa2706b6815368990d8d4798d0154",
-  "changelog": "1. 更新弹窗新增「后台下载」：边用边下，不再全屏挡着\n2. 后台下完再问你要不要装\n3. 下载改用国内访问更快的镜像，支持断点续传",
+  "sha256": "1fd9a0913c94f6e27808cdc99c05a45304392e37f144a521a2a0b7436500e9fd",
+  "changelog": "1. 修桌面挂件日期不跳：走字闹钟改成不唤醒，点亮屏幕立刻校准时间\n2. 新增 15 分钟唤醒心跳，跨天后自动把日期纠正过来\n3. 农历条灭屏后整夜不刷新也一并修了；覆盖安装/重启后立即重算",
   "force": false,
   "minSupported": 0
 }
